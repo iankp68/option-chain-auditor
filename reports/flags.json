@@ -1,0 +1,39 @@
+{
+  "chain": "data\\broken_chain.csv",
+  "records_checked": 3,
+  "flags": [
+    {
+      "rule": "convexity",
+      "severity": "hard",
+      "row_number": 3,
+      "evidence": {
+        "underlying": "SPY",
+        "expiry": "2026-12-18",
+        "option_type": "call",
+        "strike": 100.0,
+        "mid": 10.0,
+        "left_strike": 90.0,
+        "left_mid": 12.0,
+        "right_strike": 110.0,
+        "right_mid": 4.0,
+        "chord": 8.0
+      }
+    }
+  ],
+  "counts": {
+    "by_severity": {
+      "hard": 1
+    },
+    "by_rule": {
+      "convexity": 1
+    }
+  },
+  "human_decision_rows": [
+    {
+      "row_number": 3,
+      "rules": [
+        "convexity"
+      ]
+    }
+  ]
+}
