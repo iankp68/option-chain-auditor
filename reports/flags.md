@@ -1,23 +1,25 @@
 # Option-Chain Consistency Audit
 
-- Chain: `data\broken_chain.csv`
-- Records checked: 3
+- Chain: `data/heldout_chain.csv`
+- Records checked: 8
 
 ## Summary
 
-Count by severity: hard=1
+Count by severity: hard=1, warning=1
 
-Count by rule: convexity=1
+Count by rule: crossed_quote=1, monotonicity=1
 
 ## Flag table
 
 | row | rule | severity | evidence |
 |---|---|---|---|
-| row 3 | convexity | hard | underlying=SPY; expiry=2026-12-18; option_type=call; strike=100.0; mid=10.0; left_strike=90.0; left_mid=12.0; right_strike=110.0; right_mid=4.0; chord=8.0 |
+| row 4 | crossed_quote | warning | bid=9.9; ask=9.7 |
+| row 9 | monotonicity | hard | underlying=SPY; expiry=2026-12-18; option_type=call; strike=120.0; mid=2.5; prev_strike=115.0; prev_mid=1.9 |
 
 ## Rows needing a human decision
 
-- row 3: convexity
+- row 4: crossed_quote
+- row 9: monotonicity
 
 > A flagged midquote is not proof of a profitable trade once spreads and costs are counted.
 

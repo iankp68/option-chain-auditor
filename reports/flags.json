@@ -1,38 +1,52 @@
 {
-  "chain": "data\\broken_chain.csv",
-  "records_checked": 3,
+  "chain": "data/heldout_chain.csv",
+  "records_checked": 8,
   "flags": [
     {
-      "rule": "convexity",
+      "rule": "crossed_quote",
+      "severity": "warning",
+      "row_number": 4,
+      "evidence": {
+        "bid": 9.9,
+        "ask": 9.7
+      }
+    },
+    {
+      "rule": "monotonicity",
       "severity": "hard",
-      "row_number": 3,
+      "row_number": 9,
       "evidence": {
         "underlying": "SPY",
         "expiry": "2026-12-18",
         "option_type": "call",
-        "strike": 100.0,
-        "mid": 10.0,
-        "left_strike": 90.0,
-        "left_mid": 12.0,
-        "right_strike": 110.0,
-        "right_mid": 4.0,
-        "chord": 8.0
+        "strike": 120.0,
+        "mid": 2.5,
+        "prev_strike": 115.0,
+        "prev_mid": 1.9
       }
     }
   ],
   "counts": {
     "by_severity": {
-      "hard": 1
+      "hard": 1,
+      "warning": 1
     },
     "by_rule": {
-      "convexity": 1
+      "crossed_quote": 1,
+      "monotonicity": 1
     }
   },
   "human_decision_rows": [
     {
-      "row_number": 3,
+      "row_number": 4,
       "rules": [
-        "convexity"
+        "crossed_quote"
+      ]
+    },
+    {
+      "row_number": 9,
+      "rules": [
+        "monotonicity"
       ]
     }
   ]

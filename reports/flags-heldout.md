@@ -1,6 +1,6 @@
 # Option-Chain Consistency Audit
 
-- Chain: `data/heldout_chain.csv`
+- Chain: `data\heldout_chain.csv`
 - Records checked: 8
 
 ## Summary

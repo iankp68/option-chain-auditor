@@ -1,5 +1,5 @@
 {
-  "chain": "data/heldout_chain.csv",
+  "chain": "data\\heldout_chain.csv",
   "records_checked": 8,
   "flags": [
     {

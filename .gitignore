@@ -5,3 +5,4 @@
 *.token
 credentials.json
 *.log
+submission/
